@@ -5,7 +5,7 @@
 **Asignatura:** Herramientas para Inteligencia Artificial
 
 **Integrantes:**
-- Carlos Pacheco Arena
+- Carlos Pacheco Arenas
 - Mauricio Valer Campos
 
 **Fecha:** Noviembre de 2026
